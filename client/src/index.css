@@ -1,0 +1,124 @@
+/* Reset defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* App container */
+.app-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+  color: #2c3e50;
+}
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.todo-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.todo-form input,
+.todo-form textarea {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.todo-form button {
+  padding: 10px 14px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  transition: background 0.2s ease;
+}
+.todo-form button:hover {
+  background: #2980b9;
+}
+
+/* Todo list */
+.todo-list {
+  display: grid;
+  gap: 12px;
+}
+.todo-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fafafa;
+}
+.todo-item.completed strong {
+  text-decoration: line-through;
+  color: #888;
+}
+.todo-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.todo-header input[type="text"] {
+  flex: 1;
+  padding: 6px;
+  font-size: 15px;
+}
+.todo-item textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Actions */
+.todo-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+.todo-actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+.todo-actions button.edit {
+  background: #f39c12;
+  color: white;
+}
+.todo-actions button.edit:hover {
+  background: #d68910;
+}
+.todo-actions button.delete {
+  background: #e74c3c;
+  color: white;
+}
+.todo-actions button.delete:hover {
+  background: #c0392b;
+}
